@@ -1,0 +1,1001 @@
+crop_record_id,unit_id,crop_type,planting_date,harvest_date,irrigation_type,data_source,is_synthetic
+1,1,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+2,1,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+3,2,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+4,2,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+5,3,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+6,3,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+7,4,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+8,4,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+9,5,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+10,5,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+11,6,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+12,6,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+13,7,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+14,7,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+15,8,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+16,8,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+17,9,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+18,9,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+19,10,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+20,10,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+21,11,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+22,11,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+23,12,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+24,12,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+25,13,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+26,13,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+27,14,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+28,14,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+29,15,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+30,15,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+31,16,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+32,16,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+33,17,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+34,17,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+35,18,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+36,18,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+37,19,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+38,19,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+39,20,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+40,20,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+41,21,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+42,21,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+43,22,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+44,22,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+45,23,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+46,23,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+47,24,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+48,24,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+49,25,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+50,25,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+51,26,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+52,26,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+53,27,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+54,27,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+55,28,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+56,28,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+57,29,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+58,29,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+59,30,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+60,30,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+61,31,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+62,31,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+63,32,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+64,32,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+65,33,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+66,33,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+67,34,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+68,34,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+69,35,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+70,35,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+71,36,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+72,36,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+73,37,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+74,37,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+75,38,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+76,38,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+77,39,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+78,39,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+79,40,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+80,40,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+81,41,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+82,41,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+83,42,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+84,42,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+85,43,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+86,43,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+87,44,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+88,44,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+89,45,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+90,45,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+91,46,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+92,46,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+93,47,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+94,47,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+95,48,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+96,48,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+97,49,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+98,49,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+99,50,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+100,50,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+101,51,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+102,51,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+103,52,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+104,52,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+105,53,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+106,53,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+107,54,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+108,54,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+109,55,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+110,55,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+111,56,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+112,56,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+113,57,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+114,57,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+115,58,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+116,58,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+117,59,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+118,59,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+119,60,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+120,60,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+121,61,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+122,61,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+123,62,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+124,62,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+125,63,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+126,63,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+127,64,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+128,64,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+129,65,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+130,65,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+131,66,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+132,66,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+133,67,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+134,67,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+135,68,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+136,68,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+137,69,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+138,69,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+139,70,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+140,70,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+141,71,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+142,71,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+143,72,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+144,72,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+145,73,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+146,73,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+147,74,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+148,74,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+149,75,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+150,75,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+151,76,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+152,76,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+153,77,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+154,77,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+155,78,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+156,78,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+157,79,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+158,79,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+159,80,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+160,80,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+161,81,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+162,81,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+163,82,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+164,82,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+165,83,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+166,83,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+167,84,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+168,84,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+169,85,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+170,85,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+171,86,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+172,86,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+173,87,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+174,87,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+175,88,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+176,88,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+177,89,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+178,89,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+179,90,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+180,90,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+181,91,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+182,91,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+183,92,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+184,92,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+185,93,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+186,93,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+187,94,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+188,94,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+189,95,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+190,95,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+191,96,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+192,96,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+193,97,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+194,97,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+195,98,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+196,98,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+197,99,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+198,99,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+199,100,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+200,100,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+201,101,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+202,101,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+203,102,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+204,102,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+205,103,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+206,103,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+207,104,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+208,104,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+209,105,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+210,105,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+211,106,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+212,106,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+213,107,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+214,107,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+215,108,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+216,108,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+217,109,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+218,109,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+219,110,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+220,110,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+221,111,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+222,111,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+223,112,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+224,112,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+225,113,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+226,113,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+227,114,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+228,114,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+229,115,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+230,115,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+231,116,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+232,116,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+233,117,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+234,117,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+235,118,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+236,118,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+237,119,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+238,119,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+239,120,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+240,120,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+241,121,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+242,121,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+243,122,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+244,122,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+245,123,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+246,123,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+247,124,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+248,124,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+249,125,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+250,125,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+251,126,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+252,126,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+253,127,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+254,127,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+255,128,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+256,128,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+257,129,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+258,129,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+259,130,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+260,130,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+261,131,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+262,131,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+263,132,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+264,132,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+265,133,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+266,133,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+267,134,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+268,134,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+269,135,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+270,135,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+271,136,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+272,136,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+273,137,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+274,137,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+275,138,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+276,138,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+277,139,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+278,139,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+279,140,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+280,140,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+281,141,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+282,141,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+283,142,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+284,142,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+285,143,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+286,143,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+287,144,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+288,144,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+289,145,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+290,145,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+291,146,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+292,146,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+293,147,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+294,147,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+295,148,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+296,148,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+297,149,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+298,149,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+299,150,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+300,150,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+301,151,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+302,151,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+303,152,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+304,152,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+305,153,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+306,153,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+307,154,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+308,154,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+309,155,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+310,155,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+311,156,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+312,156,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+313,157,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+314,157,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+315,158,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+316,158,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+317,159,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+318,159,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+319,160,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+320,160,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+321,161,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+322,161,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+323,162,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+324,162,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+325,163,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+326,163,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+327,164,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+328,164,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+329,165,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+330,165,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+331,166,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+332,166,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+333,167,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+334,167,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+335,168,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+336,168,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+337,169,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+338,169,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+339,170,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+340,170,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+341,171,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+342,171,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+343,172,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+344,172,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+345,173,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+346,173,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+347,174,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+348,174,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+349,175,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+350,175,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+351,176,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+352,176,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+353,177,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+354,177,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+355,178,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+356,178,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+357,179,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+358,179,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+359,180,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+360,180,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+361,181,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+362,181,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+363,182,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+364,182,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+365,183,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+366,183,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+367,184,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+368,184,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+369,185,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+370,185,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+371,186,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+372,186,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+373,187,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+374,187,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+375,188,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+376,188,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+377,189,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+378,189,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+379,190,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+380,190,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+381,191,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+382,191,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+383,192,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+384,192,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+385,193,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+386,193,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+387,194,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+388,194,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+389,195,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+390,195,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+391,196,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+392,196,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+393,197,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+394,197,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+395,198,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+396,198,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+397,199,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+398,199,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+399,200,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+400,200,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+401,201,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+402,201,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+403,202,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+404,202,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+405,203,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+406,203,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+407,204,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+408,204,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+409,205,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+410,205,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+411,206,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+412,206,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+413,207,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+414,207,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+415,208,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+416,208,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+417,209,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+418,209,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+419,210,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+420,210,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+421,211,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+422,211,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+423,212,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+424,212,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+425,213,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+426,213,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+427,214,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+428,214,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+429,215,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+430,215,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+431,216,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+432,216,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+433,217,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+434,217,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+435,218,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+436,218,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+437,219,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+438,219,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+439,220,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+440,220,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+441,221,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+442,221,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+443,222,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+444,222,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+445,223,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+446,223,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+447,224,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+448,224,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+449,225,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+450,225,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+451,226,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+452,226,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+453,227,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+454,227,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+455,228,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+456,228,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+457,229,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+458,229,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+459,230,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+460,230,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+461,231,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+462,231,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+463,232,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+464,232,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+465,233,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+466,233,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+467,234,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+468,234,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+469,235,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+470,235,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+471,236,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+472,236,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+473,237,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+474,237,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+475,238,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+476,238,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+477,239,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+478,239,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+479,240,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+480,240,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+481,241,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+482,241,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+483,242,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+484,242,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+485,243,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+486,243,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+487,244,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+488,244,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+489,245,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+490,245,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+491,246,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+492,246,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+493,247,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+494,247,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+495,248,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+496,248,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+497,249,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+498,249,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+499,250,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+500,250,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+501,251,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+502,251,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+503,252,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+504,252,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+505,253,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+506,253,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+507,254,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+508,254,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+509,255,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+510,255,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+511,256,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+512,256,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+513,257,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+514,257,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+515,258,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+516,258,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+517,259,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+518,259,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+519,260,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+520,260,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+521,261,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+522,261,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+523,262,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+524,262,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+525,263,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+526,263,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+527,264,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+528,264,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+529,265,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+530,265,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+531,266,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+532,266,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+533,267,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+534,267,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+535,268,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+536,268,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+537,269,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+538,269,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+539,270,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+540,270,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+541,271,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+542,271,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+543,272,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+544,272,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+545,273,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+546,273,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+547,274,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+548,274,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+549,275,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+550,275,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+551,276,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+552,276,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+553,277,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+554,277,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+555,278,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+556,278,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+557,279,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+558,279,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+559,280,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+560,280,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+561,281,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+562,281,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+563,282,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+564,282,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+565,283,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+566,283,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+567,284,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+568,284,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+569,285,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+570,285,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+571,286,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+572,286,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+573,287,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+574,287,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+575,288,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+576,288,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+577,289,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+578,289,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+579,290,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+580,290,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+581,291,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+582,291,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+583,292,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+584,292,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+585,293,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+586,293,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+587,294,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+588,294,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+589,295,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+590,295,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+591,296,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+592,296,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+593,297,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+594,297,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+595,298,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+596,298,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+597,299,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+598,299,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+599,300,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+600,300,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+601,301,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+602,301,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+603,302,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+604,302,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+605,303,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+606,303,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+607,304,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+608,304,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+609,305,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+610,305,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+611,306,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+612,306,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+613,307,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+614,307,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+615,308,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+616,308,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+617,309,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+618,309,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+619,310,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+620,310,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+621,311,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+622,311,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+623,312,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+624,312,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+625,313,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+626,313,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+627,314,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+628,314,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+629,315,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+630,315,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+631,316,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+632,316,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+633,317,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+634,317,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+635,318,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+636,318,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+637,319,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+638,319,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+639,320,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+640,320,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+641,321,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+642,321,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+643,322,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+644,322,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+645,323,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+646,323,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+647,324,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+648,324,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+649,325,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+650,325,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+651,326,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+652,326,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+653,327,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+654,327,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+655,328,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+656,328,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+657,329,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+658,329,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+659,330,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+660,330,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+661,331,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+662,331,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+663,332,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+664,332,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+665,333,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+666,333,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+667,334,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+668,334,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+669,335,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+670,335,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+671,336,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+672,336,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+673,337,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+674,337,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+675,338,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+676,338,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+677,339,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+678,339,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+679,340,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+680,340,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+681,341,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+682,341,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+683,342,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+684,342,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+685,343,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+686,343,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+687,344,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+688,344,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+689,345,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+690,345,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+691,346,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+692,346,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+693,347,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+694,347,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+695,348,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+696,348,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+697,349,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+698,349,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+699,350,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+700,350,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+701,351,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+702,351,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+703,352,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+704,352,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+705,353,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+706,353,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+707,354,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+708,354,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+709,355,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+710,355,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+711,356,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+712,356,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+713,357,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+714,357,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+715,358,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+716,358,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+717,359,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+718,359,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+719,360,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+720,360,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+721,361,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+722,361,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+723,362,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+724,362,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+725,363,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+726,363,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+727,364,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+728,364,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+729,365,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+730,365,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+731,366,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+732,366,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+733,367,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+734,367,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+735,368,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+736,368,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+737,369,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+738,369,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+739,370,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+740,370,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+741,371,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+742,371,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+743,372,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+744,372,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+745,373,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+746,373,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+747,374,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+748,374,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+749,375,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+750,375,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+751,376,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+752,376,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+753,377,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+754,377,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+755,378,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+756,378,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+757,379,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+758,379,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+759,380,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+760,380,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+761,381,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+762,381,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+763,382,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+764,382,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+765,383,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+766,383,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+767,384,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+768,384,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+769,385,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+770,385,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+771,386,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+772,386,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+773,387,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+774,387,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+775,388,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+776,388,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+777,389,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+778,389,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+779,390,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+780,390,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+781,391,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+782,391,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+783,392,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+784,392,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+785,393,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+786,393,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+787,394,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+788,394,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+789,395,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+790,395,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+791,396,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+792,396,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+793,397,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+794,397,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+795,398,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+796,398,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+797,399,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+798,399,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+799,400,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+800,400,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+801,401,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+802,401,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+803,402,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+804,402,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+805,403,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+806,403,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+807,404,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+808,404,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+809,405,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+810,405,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+811,406,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+812,406,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+813,407,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+814,407,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+815,408,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+816,408,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+817,409,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+818,409,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+819,410,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+820,410,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+821,411,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+822,411,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+823,412,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+824,412,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+825,413,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+826,413,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+827,414,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+828,414,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+829,415,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+830,415,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+831,416,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+832,416,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+833,417,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+834,417,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+835,418,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+836,418,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+837,419,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+838,419,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+839,420,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+840,420,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+841,421,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+842,421,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+843,422,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+844,422,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+845,423,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+846,423,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+847,424,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+848,424,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+849,425,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+850,425,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+851,426,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+852,426,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+853,427,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+854,427,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+855,428,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+856,428,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+857,429,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+858,429,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+859,430,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+860,430,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+861,431,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+862,431,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+863,432,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+864,432,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+865,433,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+866,433,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+867,434,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+868,434,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+869,435,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+870,435,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+871,436,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+872,436,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+873,437,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+874,437,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+875,438,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+876,438,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+877,439,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+878,439,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+879,440,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+880,440,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+881,441,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+882,441,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+883,442,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+884,442,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+885,443,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+886,443,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+887,444,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+888,444,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+889,445,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+890,445,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+891,446,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+892,446,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+893,447,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+894,447,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+895,448,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+896,448,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+897,449,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+898,449,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+899,450,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+900,450,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+901,451,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+902,451,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+903,452,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+904,452,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+905,453,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+906,453,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+907,454,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+908,454,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+909,455,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+910,455,Barley,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+911,456,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+912,456,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+913,457,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+914,457,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+915,458,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+916,458,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+917,459,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+918,459,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+919,460,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+920,460,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+921,461,Barley,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+922,461,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+923,462,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+924,462,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+925,463,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+926,463,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+927,464,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+928,464,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+929,465,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+930,465,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+931,466,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+932,466,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+933,467,Sugar Beet,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+934,467,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+935,468,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+936,468,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+937,469,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+938,469,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+939,470,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+940,470,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+941,471,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+942,471,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+943,472,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+944,472,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+945,473,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+946,473,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+947,474,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+948,474,Chickpea,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+949,475,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+950,475,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+951,476,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+952,476,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+953,477,Sugar Beet,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+954,477,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+955,478,Sunflower,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+956,478,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+957,479,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+958,479,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+959,480,Wheat,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+960,480,Barley,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+961,481,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+962,481,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+963,482,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+964,482,Chickpea,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+965,483,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+966,483,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+967,484,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+968,484,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+969,485,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+970,485,Wheat,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+971,486,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+972,486,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+973,487,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+974,487,Sugar Beet,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+975,488,Chickpea,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+976,488,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+977,489,Barley,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+978,489,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+979,490,Chickpea,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+980,490,Sunflower,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+981,491,Sunflower,2024-04-01,2024-09-01,Sprinkler,Synthetic demonstration data,True
+982,491,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+983,492,Chickpea,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+984,492,Chickpea,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+985,493,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+986,493,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+987,494,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+988,494,Sunflower,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+989,495,Wheat,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+990,495,Sunflower,2025-04-01,2025-09-01,Rainfed,Synthetic demonstration data,True
+991,496,Wheat,2024-04-01,2024-09-01,Rainfed,Synthetic demonstration data,True
+992,496,Barley,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+993,497,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+994,497,Wheat,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+995,498,Sunflower,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+996,498,Sugar Beet,2025-04-01,2025-09-01,Drip,Synthetic demonstration data,True
+997,499,Barley,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+998,499,Wheat,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
+999,500,Sugar Beet,2024-04-01,2024-09-01,Drip,Synthetic demonstration data,True
+1000,500,Sugar Beet,2025-04-01,2025-09-01,Sprinkler,Synthetic demonstration data,True
