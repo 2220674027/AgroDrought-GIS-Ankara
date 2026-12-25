@@ -1,0 +1,121 @@
+ district_name | observed_units | cropland_area_ha | mean_ndvi | mean_ndmi | mean_nddi 
+---------------+----------------+------------------+-----------+-----------+-----------
+ Beypazarı     |             14 |           800.27 |    0.1033 |   -0.0994 |   -1.1885
+ Yenimahalle   |             31 |          1469.44 |    0.1307 |   -0.0568 |    0.7927
+ Haymana       |            148 |          9926.47 |    0.1349 |   -0.0879 |   -0.8314
+ Polatlı       |           2252 |        145801.98 |    0.1454 |   -0.0651 |   -0.0698
+ Ayaş          |            105 |          6778.15 |    0.2598 |    0.0257 |    0.5131
+(5 rows)
+
+  district_name  | drought_class | total_assessments | mean_drought_score 
+-----------------+---------------+-------------------+--------------------
+ Sereflikochisar | Extreme       |                57 |              91.45
+ Haymana         | Extreme       |                85 |              90.05
+ Bala            | Extreme       |                53 |              89.83
+ Polatli         | Extreme       |                77 |              89.47
+ Golbasi         | Extreme       |                58 |              89.01
+ Kalecik         | Extreme       |                60 |              88.46
+ Haymana         | Severe        |               102 |              70.98
+ Sereflikochisar | Severe        |                58 |              69.87
+ Polatli         | Severe        |                52 |              69.86
+ Bala            | Severe        |                60 |              69.60
+ Kalecik         | Severe        |                75 |              69.37
+ Golbasi         | Severe        |                68 |              69.00
+(12 rows)
+
+  district_name  | assessed_units | assessed_area_ha | drought_area_ha | drought_area_percentage 
+-----------------+----------------+------------------+-----------------+-------------------------
+ Bala            |             26 |          2600.00 |         1900.00 |                   73.08
+ Haymana         |             48 |          4800.00 |         3500.00 |                   72.92
+ Golbasi         |             34 |          3400.00 |         2200.00 |                   64.71
+ Kalecik         |             32 |          3200.00 |         1900.00 |                   59.38
+ Sereflikochisar |             30 |          3000.00 |         1600.00 |                   53.33
+ Polatli         |             30 |          3000.00 |         1200.00 |                   40.00
+(6 rows)
+
+ unit_id |  district_name  | drought_class | nearby_irrigation_points 
+---------+-----------------+---------------+--------------------------
+      63 | Golbasi         | Extreme       |                       16
+      37 | Bala            | Severe        |                       16
+     120 | Bala            | Severe        |                       15
+      62 | Haymana         | Severe        |                       15
+      96 | Haymana         | Extreme       |                       15
+      73 | Sereflikochisar | Severe        |                       14
+     145 | Golbasi         | Extreme       |                       14
+      66 | Kalecik         | Severe        |                       14
+      88 | Haymana         | Severe        |                       14
+     123 | Golbasi         | Extreme       |                       14
+      70 | Golbasi         | Extreme       |                       13
+      41 | Haymana         | Extreme       |                       13
+     154 | Golbasi         | Severe        |                       12
+     168 | Golbasi         | Extreme       |                       12
+      12 | Sereflikochisar | Severe        |                       12
+     122 | Haymana         | Extreme       |                       12
+      74 | Haymana         | Severe        |                       12
+      90 | Kalecik         | Extreme       |                       12
+      14 | Haymana         | Extreme       |                       11
+      87 | Haymana         | Severe        |                       11
+(20 rows)
+
+ unit_id |  district_name  | drought_class | irrigation_id | distance_m 
+---------+-----------------+---------------+---------------+------------
+      20 | Golbasi         | Severe        |           182 |    1392.84
+       7 | Kalecik         | Severe        |            75 |    1314.41
+     189 | Haymana         | Severe        |           139 |     917.36
+      21 | Polatli         | Extreme       |           134 |     841.81
+       2 | Haymana         | Extreme       |           178 |     840.52
+       5 | Polatli         | Extreme       |            75 |     810.84
+     136 | Bala            | Extreme       |             8 |     765.62
+     129 | Polatli         | Severe        |           114 |     731.64
+      16 | Bala            | Severe        |            59 |     726.71
+      41 | Haymana         | Extreme       |            54 |     702.46
+      79 | Haymana         | Severe        |           121 |     657.04
+     155 | Sereflikochisar | Extreme       |           188 |     651.34
+     187 | Bala            | Severe        |           139 |     635.24
+     123 | Golbasi         | Extreme       |             7 |     609.42
+     130 | Golbasi         | Extreme       |           188 |     596.00
+     173 | Kalecik         | Extreme       |            67 |     583.84
+     104 | Kalecik         | Severe        |           121 |     544.67
+     161 | Sereflikochisar | Severe        |           138 |     541.34
+     144 | Polatli         | Extreme       |            43 |     507.33
+     145 | Golbasi         | Extreme       |            64 |     490.25
+(20 rows)
+
+ year | months | total_records | mean_spi | mean_monthly_rainfall_mm | drought_records | drought_percentage 
+------+--------+---------------+----------+--------------------------+-----------------+--------------------
+ 2021 |     12 |         12996 |   -0.120 |                    37.39 |             738 |               5.68
+ 2022 |     12 |         12996 |    0.267 |                    38.01 |            2349 |              18.07
+ 2023 |     12 |         12996 |    0.401 |                    42.99 |            2156 |              16.59
+ 2024 |     12 |         12996 |   -0.225 |                    33.79 |            1945 |              14.97
+ 2025 |      2 |          2166 |   -0.824 |                    22.24 |             581 |              26.82
+(5 rows)
+
+ unit_id |  district_name  | drought_occurrences | mean_drought_score | first_occurrence | last_occurrence 
+---------+-----------------+---------------------+--------------------+------------------+-----------------
+     164 | Kalecik         |                   8 |              79.14 | 2021-05-01       | 2025-05-01
+      73 | Sereflikochisar |                   8 |              77.71 | 2021-05-01       | 2025-08-01
+     199 | Bala            |                   8 |              74.70 | 2021-08-01       | 2025-05-01
+      45 | Golbasi         |                   8 |              74.70 | 2021-05-01       | 2025-08-01
+      21 | Polatli         |                   7 |              86.14 | 2021-05-01       | 2025-08-01
+     187 | Bala            |                   7 |              81.06 | 2022-05-01       | 2025-08-01
+     155 | Sereflikochisar |                   7 |              80.20 | 2021-08-01       | 2025-08-01
+      39 | Kalecik         |                   7 |              79.08 | 2021-08-01       | 2025-05-01
+      89 | Haymana         |                   7 |              78.98 | 2021-05-01       | 2025-05-01
+     144 | Polatli         |                   7 |              76.47 | 2021-08-01       | 2025-08-01
+     153 | Kalecik         |                   7 |              76.40 | 2021-08-01       | 2025-08-01
+      30 | Golbasi         |                   7 |              75.77 | 2021-05-01       | 2025-08-01
+      78 | Polatli         |                   6 |              94.32 | 2021-05-01       | 2025-05-01
+     175 | Bala            |                   6 |              88.43 | 2021-05-01       | 2025-08-01
+      43 | Haymana         |                   6 |              88.03 | 2021-05-01       | 2025-05-01
+      15 | Haymana         |                   6 |              86.60 | 2021-05-01       | 2025-08-01
+      86 | Sereflikochisar |                   6 |              85.27 | 2021-08-01       | 2025-05-01
+      41 | Haymana         |                   6 |              85.21 | 2021-05-01       | 2025-08-01
+      55 | Bala            |                   6 |              83.79 | 2021-05-01       | 2025-08-01
+      75 | Bala            |                   6 |              83.48 | 2021-08-01       | 2025-08-01
+(20 rows)
+
+ matched_records | ndvi_spi_correlation | ndmi_spi_correlation | nddi_spi_correlation | score_spi_correlation 
+-----------------+----------------------+----------------------+----------------------+-----------------------
+            2000 |               1.0000 |               1.0000 |              -0.8231 |               -1.0000
+(1 row)
+
