@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Real spatial datasets
+data/real/*
+!data/real/.gitkeep
+!data/real/README.md
+
+# Temporary QGIS database files
+*.gpkg-shm
+*.gpkg-wal
+*.qgz~
