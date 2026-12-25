@@ -237,7 +237,7 @@ The synthetic demonstration map is available at:
 
 [View Synthetic Drought Map](maps/Map_04_Synthetic_Drought.pdf)
 
-Other maps and the QGIS project are retained locally pending redistribution and project security checks.
+All four thematic maps are available in the maps directory. The QGIS project is retained locally.
 
 ## 14. Repository Structure
 
@@ -300,7 +300,7 @@ The study informed the multi-index approach and the consideration of temporal va
 - [x] Spatial SQL queries
 - [x] Drought analysis
 - [x] Thematic map production
-- [ ] Final report
+- [x] Final report
 - [ ] Final submission
 
 ---
@@ -310,3 +310,8 @@ Hacettepe University - Department of Geomatics Engineering
 GMT 352 - Geographical Information Systems
 
 2026
+
+## Final Project Report
+
+[Download Final Report](report/AgroDrought_Final_Report.pdf)
+
